@@ -4,6 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/1163/1163661.png">
     <title>Weather App</title>
 
     <!-- Font Awesome -->
@@ -43,40 +44,45 @@
 
         <section class="weather-section">
 
-            <div class="weather-img">
-                <img src="./img1.png" alt="Sunny weather">
+            <div class="card-items">
+                <div class="weather-img">
+                    <img src="./img1.png" alt="Sunny weather">
+                </div>
+
+                <div class="location-weather">
+
+                    <div class="location">
+                        <p id="city-name">New Delhi</p>
+                    </div>
+
+                    <div class="temp">
+                        <h2 id="temperature">28°C</h2>
+                    </div>
+
+                    <div class="sunny">
+                        <p id="weather-condition">Sunny</p>
+                    </div>
+                </div>
+
             </div>
 
-            <div class="location-weather">
 
-                <div class="location">
-                    <p id="city-name">New Delhi</p>
-                </div>
-
-                <div class="temp">
-                    <h2 id="temperature">28°C</h2>
-                </div>
-
-                <div class="sunny">
-                    <p id="weather-condition">Sunny</p>
-                </div>
-
-            </div>
-
-            <!-- Weather Details -->
             <div class="location-footer">
 
                 <div class="humidity">
+                    <i class="fa-solid fa-droplet"></i>
                     <p>Humidity</p>
                     <p id="humidity">65%</p>
                 </div>
 
                 <div class="wind-speed">
+                    <i class="fa-solid fa-wind"></i>
                     <p>Wind Speed</p>
                     <p id="wind-speed">12 km/h</p>
                 </div>
 
                 <div class="feels-like">
+                    <i class="fa-solid fa-temperature-half"></i>
                     <p>Feels Like</p>
                     <p id="feels-like">30°C</p>
                 </div>
